@@ -16,4 +16,4 @@ test:
 
 production:
   <<: *default
-  detabase: fantasy_finder_prod
+  database: fantasy_finder_prod
